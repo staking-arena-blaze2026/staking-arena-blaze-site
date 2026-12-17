@@ -4,7 +4,7 @@
   "sourceCommit": "28ffd65ec1e84190e107230a99105b68dc1f1722",
   "websiteRepository": "https://github.com/staking-arena-blaze2026/staking-arena-blaze-site",
   "url": "https://staking-arena-blaze2026.github.io/staking-arena-blaze-site/",
-  "builtAt": "2026-12-16T21:57:24.387Z",
+  "builtAt": "2026-12-17T02:03:38.963Z",
   "network": "mainnet",
   "defaultNetwork": "mainnet",
   "networks": [
@@ -204,42 +204,42 @@
     },
     {
       "path": "public-index/chipnet/index.json",
-      "sha256": "dd10c6692b52c8822032fed14599e4c95bb84117c9fb00deae5a52bf2c463018",
+      "sha256": "84cc8f2046439aeb81c28b6e7a115f9ea477802cfa58810d8118feea68bdf01f",
       "bytes": 655
     },
     {
       "path": "public-index/chipnet/state.json",
-      "sha256": "88c928bd7308ae6cee3c6aafa82b639cabeda22a2c30dbdbda789740c712402b",
+      "sha256": "0157e9bbf15fac1e86ff7819e9b38149cf5fec8f7a5e1a7c647efbed85e63c7b",
       "bytes": 961389
     },
     {
       "path": "public-index/mainnet/index.json",
-      "sha256": "0937a673c16a3d12ac2af8df5087f73cdb08d2c22eee921f686c156378993bd2",
-      "bytes": 1474
+      "sha256": "37da08b61476e70eaa5448c1b133b53f45a2eff1b835cedf269db54020f8a700",
+      "bytes": 1623
     },
     {
       "path": "public-index/mainnet/state.json",
-      "sha256": "b69a33f868598b4d5a7a0645635fef93648bf4435bd34ba1b21719ac6f9500a0",
+      "sha256": "101dfc616f9ecfb6983b73de51cb48813a0e3b5fc8dfce67d387fdb2229da760",
       "bytes": 1009849
     },
     {
       "path": "public-index/queue/chipnet/index.json",
-      "sha256": "720d112ba8c6c587b14349a7c385489f0809563cdb7d97b3c8c6bcf7b66f3192",
+      "sha256": "3db75526051d5ffa793b458ef03c89a6abb73799800f00cb2f9b18236d725e57",
       "bytes": 2743
     },
     {
       "path": "public-index/queue/chipnet/state.json",
-      "sha256": "e8cc6e3363325d08ddab1c673a7f35f23394388b2162a76decae8563dce3ea03",
+      "sha256": "aa7d1d3d9e00fed36a3e999bbe15faf4cec8eb97a7ad97fecc4f830e0d9e3353",
       "bytes": 3086
     },
     {
       "path": "public-index/queue/mainnet/index.json",
-      "sha256": "5e529063767acf398455d12a1007f3f12cf8f93b24aee5699a246b5928f5a52f",
-      "bytes": 9122
+      "sha256": "b1bf66dc4395141ed3f37305c41fca16e3acb22b00880239b18fd3af9bb6f5ff",
+      "bytes": 9204
     },
     {
       "path": "public-index/queue/mainnet/state.json",
-      "sha256": "f57a49638b854fc1a60e4c8c4402ac4760f7a34dedea7a377cc69c36e85f00a4",
+      "sha256": "6862227e0ea3eb26f4dc76a9e69ffc9bd1d0e5ac5ad032e7c9919d370f1229e8",
       "bytes": 10669
     },
     {
